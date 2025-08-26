@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colisionador de Partículas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-atom"></i> COLISIONADOR DE PARTÍCULAS</h1>
+        <p class="subtitle">Simula fusiones de partículas subatómicas y observa las animaciones</p>
+        
+        <form id="fusionForm">
+            <div class="form-group">
+                <input type="text" id="particula1" placeholder="Partícula 1 (ej: proton)" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="particula2" placeholder="Partícula 2 (ej: electron)" required>
+            </div>
+            <button type="submit">
+                <i class="fas fa-bolt"></i> INICIAR FUSIÓN
+            </button>
+        </form>
+        
+        <div id="resultadoContainer" style="display: none;">
+            <!-- Aquí se mostrarán los resultados -->
+        </div>
+        
+        <div class="examples">
+            <h3>Ejemplos de fusiones con animaciones</h3>
+            <div class="example-list">
+                <!-- Ejemplos interactivos -->
+                <div class="example-item" onclick="setParticles('proton', 'electron')">
+                    <div class="example-preview">
+                        <img src="gifs/proton_electron.gif" alt="Captura electrónica">
+                        <div class="example-overlay">
+                            <i class="fas fa-play-circle play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="example-header">
+                        <i class="fas fa-exchange-alt"></i>
+                        <div class="example-particles">Protón + Electrón</div>
+                    </div>
+                    <div class="example-result">Resultado: Neutrón</div>
+                </div>
+                
+                <!-- Más ejemplos aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
